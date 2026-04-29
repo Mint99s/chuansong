@@ -229,15 +229,15 @@ class Game:
         self.screen.blit(title, title_rect)
         
         instructions = [
-            "操作说明：",
+            "Controls:",
             "",
-            "方向键/WASD - 移动和跳跃",
-            "鼠标左键 - 放置蓝色传送门",
-            "鼠标右键 - 放置橙色传送门",
-            "R - 重新开始当前关卡",
-            "ESC - 暂停游戏",
+            "Arrow Keys/WASD - Move and Jump",
+            "Left Mouse - Place Blue Portal",
+            "Right Mouse - Place Orange Portal",
+            "R - Restart Level",
+            "ESC - Pause Game",
             "",
-            "按 Enter 开始游戏"
+            "Press Enter to Start"
         ]
         
         for i, text in enumerate(instructions):
@@ -266,7 +266,7 @@ class Game:
         self.draw_hud()
     
     def draw_hud(self):
-        level_text = f"关卡 {self.current_level + 1}/{self.max_level}"
+        level_text = f"Level {self.current_level + 1}/{self.max_level}"
         text = self.font_small.render(level_text, True, WHITE)
         self.screen.blit(text, (10, 10))
         
@@ -289,11 +289,11 @@ class Game:
         overlay.fill(BLACK)
         self.screen.blit(overlay, (0, 0))
         
-        text = self.font_large.render("游戏暂停", True, WHITE)
+        text = self.font_large.render("PAUSED", True, WHITE)
         text_rect = text.get_rect(center=(SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2 - 50))
         self.screen.blit(text, text_rect)
         
-        subtext = self.font_medium.render("按 ESC 继续", True, LIGHT_GRAY)
+        subtext = self.font_medium.render("Press ESC to Continue", True, LIGHT_GRAY)
         subtext_rect = subtext.get_rect(center=(SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2 + 20))
         self.screen.blit(subtext, subtext_rect)
     
@@ -303,11 +303,11 @@ class Game:
         overlay.fill(BLACK)
         self.screen.blit(overlay, (0, 0))
         
-        text = self.font_large.render("游戏结束", True, (255, 100, 100))
+        text = self.font_large.render("GAME OVER", True, (255, 100, 100))
         text_rect = text.get_rect(center=(SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2 - 50))
         self.screen.blit(text, text_rect)
         
-        subtext = self.font_medium.render("按 Enter 重试", True, LIGHT_GRAY)
+        subtext = self.font_medium.render("Press Enter to Retry", True, LIGHT_GRAY)
         subtext_rect = subtext.get_rect(center=(SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2 + 20))
         self.screen.blit(subtext, subtext_rect)
     
@@ -317,14 +317,14 @@ class Game:
         overlay.fill(BLACK)
         self.screen.blit(overlay, (0, 0))
         
-        text = self.font_large.render("关卡完成！", True, GREEN)
+        text = self.font_large.render("LEVEL COMPLETE!", True, GREEN)
         text_rect = text.get_rect(center=(SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2 - 50))
         self.screen.blit(text, text_rect)
         
         if self.current_level < self.max_level - 1:
-            subtext = self.font_medium.render("按 N 进入下一关", True, LIGHT_GRAY)
+            subtext = self.font_medium.render("Press N for Next Level", True, LIGHT_GRAY)
         else:
-            subtext = self.font_medium.render("按 N 完成游戏", True, LIGHT_GRAY)
+            subtext = self.font_medium.render("Press N to Complete Game", True, LIGHT_GRAY)
         subtext_rect = subtext.get_rect(center=(SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2 + 20))
         self.screen.blit(subtext, subtext_rect)
     
@@ -335,11 +335,11 @@ class Game:
         self.screen.blit(overlay, (0, 0))
         
         lines = [
-            ("恭喜通关！", self.font_large, (100, 255, 150)),
+            ("CONGRATULATIONS!", self.font_large, (100, 255, 150)),
             ("", self.font_medium, WHITE),
-            ("你成功完成了所有关卡！", self.font_medium, WHITE),
+            ("You have completed all levels!", self.font_medium, WHITE),
             ("", self.font_medium, WHITE),
-            ("按 Enter 返回主菜单", self.font_medium, LIGHT_GRAY)
+            ("Press Enter to Return to Menu", self.font_medium, LIGHT_GRAY)
         ]
         
         start_y = SCREEN_HEIGHT // 2 - len(lines) * 25

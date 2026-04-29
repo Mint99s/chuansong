@@ -8,7 +8,7 @@ import os
 SCREEN_WIDTH = 800
 SCREEN_HEIGHT = 600
 FPS = 60
-TITLE = "传送门解谜平台游戏"
+TITLE = "Portal Puzzle Platformer"
 
 WHITE = (255, 255, 255)
 BLACK = (0, 0, 0)
