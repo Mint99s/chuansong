@@ -2,6 +2,9 @@
 # -*- coding: utf-8 -*-
 """
 关卡数据
+注意：所有坐标使用 tile 索引（0-19 for x, 0-14 for y）
+每个 tile = 40 像素
+屏幕：800x600 = 20x15 tiles
 """
 from settings import TILE_SIZE, SCREEN_WIDTH, SCREEN_HEIGHT
 
@@ -11,12 +14,12 @@ LEVELS = [
         "description": "Learn movement and jumping",
         "player_start": (100, 480),
         "walls": [
-            (0, 520, 20, 1, True),
+            (0, 13, 20, 2, True),
             (0, 0, 1, 13, False),
             (19, 0, 1, 13, False),
             (0, 0, 20, 1, False),
-            (5, 440, 4, 1, True),
-            (12, 360, 4, 1, True),
+            (5, 11, 4, 1, True),
+            (12, 9, 4, 1, True),
         ],
         "boxes": [],
         "buttons": [],
@@ -29,11 +32,11 @@ LEVELS = [
         "description": "Learn to place and use portals",
         "player_start": (100, 480),
         "walls": [
-            (0, 520, 20, 1, True),
+            (0, 13, 20, 2, True),
             (0, 0, 1, 13, False),
             (19, 0, 1, 13, False),
             (0, 0, 20, 1, False),
-            (8, 200, 4, 8, False),
+            (8, 5, 4, 8, False),
         ],
         "boxes": [],
         "buttons": [],
@@ -46,12 +49,12 @@ LEVELS = [
         "description": "Learn to push boxes",
         "player_start": (100, 480),
         "walls": [
-            (0, 520, 20, 1, True),
+            (0, 13, 20, 2, True),
             (0, 0, 1, 13, False),
             (19, 0, 1, 13, False),
             (0, 0, 20, 1, False),
-            (10, 320, 5, 1, True),
-            (14, 400, 3, 3, False),
+            (10, 8, 5, 1, True),
+            (14, 10, 3, 3, False),
         ],
         "boxes": [
             (300, 480),
@@ -66,11 +69,11 @@ LEVELS = [
         "description": "Use box to press button and open exit",
         "player_start": (100, 480),
         "walls": [
-            (0, 520, 20, 1, True),
+            (0, 13, 20, 2, True),
             (0, 0, 1, 13, False),
             (19, 0, 1, 13, False),
             (0, 0, 20, 1, False),
-            (8, 320, 4, 1, True),
+            (8, 8, 4, 1, True),
         ],
         "boxes": [
             (300, 480),
@@ -87,12 +90,12 @@ LEVELS = [
         "description": "Avoid or disable lasers",
         "player_start": (100, 480),
         "walls": [
-            (0, 520, 20, 1, True),
+            (0, 13, 20, 2, True),
             (0, 0, 1, 13, False),
             (19, 0, 1, 13, False),
             (0, 0, 20, 1, False),
-            (5, 400, 4, 1, True),
-            (12, 320, 4, 1, True),
+            (5, 10, 4, 1, True),
+            (12, 8, 4, 1, True),
         ],
         "boxes": [],
         "buttons": [],
@@ -107,15 +110,15 @@ LEVELS = [
         "description": "Use all skills you learned",
         "player_start": (100, 480),
         "walls": [
-            (0, 520, 20, 1, True),
+            (0, 13, 20, 2, True),
             (0, 0, 1, 13, False),
             (19, 0, 1, 13, False),
             (0, 0, 20, 1, False),
-            (6, 400, 3, 1, True),
-            (12, 320, 3, 1, True),
-            (8, 240, 4, 1, True),
-            (4, 160, 4, 1, True),
-            (10, 200, 1, 3, False),
+            (6, 10, 3, 1, True),
+            (12, 8, 3, 1, True),
+            (8, 6, 4, 1, True),
+            (4, 4, 4, 1, True),
+            (10, 5, 1, 3, False),
         ],
         "boxes": [
             (400, 480),
